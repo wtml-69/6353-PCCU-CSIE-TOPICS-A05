@@ -72,7 +72,7 @@ MIMIC_PAIRS = [
 
 
 def main() -> None:
-    project_root = Path.home() / "dobot_project"
+    project_root = Path.home() / "dobot_project" / "6353-PCCU-CSIE-TOPICS-A05"
     assets_dir = project_root / "assets" / "dobot"
     urdf_path = assets_dir / "magician.urdf"
     out_path = assets_dir / "magician_scene.mjcf"

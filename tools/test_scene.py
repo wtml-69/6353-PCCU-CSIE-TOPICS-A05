@@ -23,7 +23,7 @@ def main() -> None:
     parser.add_argument("--viewer", action="store_true")
     args = parser.parse_args()
 
-    project_root = Path.home() / "dobot_project"
+    project_root = Path.home() / "dobot_project" / "6353-PCCU-CSIE-TOPICS-A05"
     mjcf_path = project_root / "assets" / "dobot" / "magician_scene.mjcf"
 
     if not mjcf_path.exists():

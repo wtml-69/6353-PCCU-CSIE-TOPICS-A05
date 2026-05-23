@@ -51,9 +51,9 @@
         </body>
       </body>
     </body>
-    <body name="test_block" pos="0.2 0 -0.106">
+    <body name="test_block" pos="0.2 0 -0.126">
       <joint name="test_block_freejoint" type="free"/>
-      <geom name="test_block_geom" size="0.01 0.01 0.01" type="box" conaffinity="3" mass="0.05" rgba="0.9 0.3 0.3 1"/>
+      <geom name="test_block_geom" size="0.005 0.005 0.005" type="box" conaffinity="3" mass="0.05" rgba="0.9 0.3 0.3 1"/>
     </body>
     <body name="target_zone" pos="0.2 0.1 -0.13" mocap="true">
       <inertial pos="0 0 0" mass="0.0064" diaginertia="3.41387e-06 3.41387e-06 6.82667e-06"/>
